@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title><%= listing.name %> - Dummy Shop</title>
+        <link rel="stylesheet" href="/css/styles.css">
+    </head>
+    <body>
+        <header>
+            <p><a href="/">&larr; Back to Dummy Shop</a></p>
+        </header>
+
+        <main>
+            <h1 class="product-name"><%= listing.name %></h1>
+
+            <p class="price">$<%= listing.price %></p>
+
+            <p class="rating">
+                <span class="rating-value"><%= listing.rating %></span> out of 5
+                (<span class="review-count"><%= listing.reviews %></span> reviews)
+            </p>
+
+            <ul class="details">
+                <li>Brand: <span class="brand"><%= listing.brand %></span></li>
+                <li>Color: <span class="color"><%= listing.color %></span></li>
+                <li>Condition: <span class="condition"><%= listing.condition %></span></li>
+                <li>Availability: <span class="stock"><%= listing.stock %></span> in stock</li>
+                <li>SKU: <span class="sku"><%= listing.sku %></span></li>
+            </ul>
+
+            <p class="description">
+                The <%= listing.name %> is a top-quality item available now at Dummy Shop.
+                This <%= listing.condition.toLowerCase() %> <%= listing.brand %> product in
+                <%= listing.color.toLowerCase() %> is ready to ship.
+            </p>
+
+            <button type="button">Add to Cart</button>
+        </main>
+    </body>
+</html>
